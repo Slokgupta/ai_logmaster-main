@@ -409,6 +409,11 @@ Contributions welcome! Please:
 4. Add tests if applicable
 5. Submit a pull request
 
+## 👥 Contributors
+
+- **[Divyansh](https://github.com/Divodude)** — Creator & maintainer
+- **[Slok Gupta](https://github.com/Slokgupta)** — Collaborator, involved from early development; contributed a substantial mix of new features and fixes across the project
+
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) file for details.
@@ -450,4 +455,4 @@ Built with:
 
 ---
 
-**Made with ❤️ by Divyansh**
+**Made with ❤️ by Divyansh & Slok Gupta**
